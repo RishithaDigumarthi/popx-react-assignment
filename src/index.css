@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7f8f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.mobile-container {
+  width: 375px;
+  height: 812px;
+  background: white;
+  border: 1px solid #e5e5e5;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+.landing-content {
+  position: absolute;
+  bottom: 40px;
+  left: 20px;
+  right: 20px;
+}
+
+.landing-content h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.landing-content p {
+  color: #6c757d;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.create-btn {
+  width: 100%;
+  padding: 14px;
+  background: #6c25ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  background: #cebafb;
+  color: #1d1d1d;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.login-content {
+  padding: 40px 20px;
+}
+
+.login-content h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.login-content p {
+  color: #6c757d;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.login-content input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.signin-btn {
+  width: 100%;
+  padding: 14px;
+  background: #cbcbcb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.signup-content {
+  padding: 30px 20px;
+  height: 100%;
+  position: relative;
+}
+
+.signup-content h1 {
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.signup-content input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+}
+
+.radio-group {
+  margin-top: 15px;
+}
+
+.radio-group p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.radio-group-options {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-group-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.radio-group-options input[type="radio"] {
+  margin: 0;
+}
+.account-header {
+  padding: 20px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.account-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.account-content {
+  padding: 20px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-section h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.profile-section p {
+  color: #555;
+  font-size: 14px;
+}
+
+.description {
+  color: #444;
+  line-height: 1.6;
+  font-size: 14px;
+}
